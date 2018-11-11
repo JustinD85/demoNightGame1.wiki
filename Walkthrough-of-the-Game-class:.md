@@ -1,4 +1,4 @@
-# How to use Game Class:
+# Step-by-Step
 ## Define it
 ``` javascript 
 const game = new Game();
