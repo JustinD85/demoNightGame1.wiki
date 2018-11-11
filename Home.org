@@ -1,0 +1,10 @@
+* Welcome to the demoNightGame1 wiki!
+This is where we could document our code for others to use.
+** Classes available to Controllers:
+=class Game{
+
+
+
+
+
+}=
